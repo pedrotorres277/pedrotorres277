@@ -7,15 +7,15 @@
 
 🔧 Tecnologias e Ferramentas
 
-Front-end: HTML, CSS, JavaScript, Bootstrap
+<p align="left"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" height="40"/> </p>
 
-Banco de Dados: MongoDB (básico), Firebase
+🎯 Em andamento:
 
-Outros: Git, GitHub, Excel Avançado, Pacote Office
-
-Em andamento: Python, SQL, React
+<p align="left"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" height="40"/>
 
 📌 Projetos em Destaque
+
+✂️ Landing Page Barbearia Navalha de Ouro (HTML, CSS, JS): Página institucional moderna e responsiva
 
 📝 ToDoList (React): Aplicação para gerenciamento de tarefas
 
