@@ -1,7 +1,7 @@
 👋 Olá, eu sou o Pedro Lucas Torres!
 
 🎓 Estudante de Ciência da Computação (4º semestre)
-💻 Atualmente focado em Desenvolvimento Web (HTML, CSS, JavaScript, Bootstrap) e iniciando estudos em Python e Firebase
+💻 Atualmente focado em Desenvolvimento Web (HTML, CSS, JavaScript, Bootstrap) e iniciando estudos em NodeJS e React
 📊 Interessado também em Análise de Dados e soluções que unem tecnologia e processos de negócio
 🚀 Buscando minha primeira oportunidade como estagiário ou desenvolvedor júnior
 
@@ -11,7 +11,7 @@
 
 🎯 Em andamento:
 
-<p align="left"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" height="40"/>
+<p align="left"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="40" height="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" height="40"/>
 
 📌 Projetos em Destaque
 
